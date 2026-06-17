@@ -18,11 +18,11 @@ DOCUMENT_TYPE_MAP = {
     "order.completed": "POS Order",
     "order.created": "POS Order",
     "order.closed": "POS Order",
-    "payment.captured": "Card Payment",
-    "payment.completed": "Card Payment",
-    "transaction.sale": "Card Payment",
-    "transaction.captured": "Card Payment",
-    "sale.completed": "Card Payment",
+    "payment.captured": "Global Payments Sale",
+    "payment.completed": "Global Payments Sale",
+    "transaction.sale": "Global Payments Sale",
+    "transaction.captured": "Global Payments Sale",
+    "sale.completed": "Global Payments Sale",
 }
 
 ERP_DISPLAY_LABEL = "Global Payments (Genius POS)"
