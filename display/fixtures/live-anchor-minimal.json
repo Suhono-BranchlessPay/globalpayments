@@ -1,0 +1,19 @@
+{
+  "event_type": "globalpayments_payment_captured",
+  "reference_id": "TXN-LIVECHK",
+  "amount": 25,
+  "currency": "USD",
+  "amount_enriched": true,
+  "metadata_enriched": false,
+  "timestamp": null,
+  "anchor_time": null,
+  "voucher_date": null,
+  "company_name": null,
+  "party_name": null,
+  "voucher_no": null,
+  "voucher_type": null,
+  "erp": null,
+  "metadata": {},
+  "business": null,
+  "anchor_id": "81ddeff3-a994-4fa8-bd37-2f876565b985"
+}

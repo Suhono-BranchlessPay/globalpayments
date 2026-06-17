@@ -1,0 +1,32 @@
+{
+  "event_type": "globalpayments_payment_captured",
+  "reference_id": "TXN-LIVECHK",
+  "amount": 25,
+  "currency": "USD",
+  "amount_enriched": true,
+  "metadata_enriched": true,
+  "voucher_date": "2026-06-17",
+  "timestamp": "2026-06-17T02:55:28.028+00",
+  "business_name": "Global Payments Merchant",
+  "erp_system": "Global Payments (Genius POS)",
+  "tenant_id": "MER_24b729ee1ce941c1bd27dfca8686ee6c",
+  "metadata": {
+    "erp": "globalpayments",
+    "erp_system": "Global Payments (Genius POS)",
+    "platform": "Genius POS",
+    "parent_company": "Global Payments (Xenial / Heartland)",
+    "company_name": "Global Payments Merchant",
+    "business_name": "Global Payments Merchant",
+    "merchant_id": "MER_24b729ee1ce941c1bd27dfca8686ee6c",
+    "site_id": "SITE-DEMO",
+    "document_type": "Card Payment",
+    "status": "CAPTURED",
+    "gp_event": "payment.captured",
+    "voucher_date": "2026-06-17",
+    "create_date": "2026-06-17",
+    "amount_enriched": true,
+    "metadata_enriched": true
+  },
+  "anchor_id": "81ddeff3-a994-4fa8-bd37-2f876565b985",
+  "verify_url": "https://branchlesspay.com/verify/81ddeff3-a994-4fa8-bd37-2f876565b985"
+}
