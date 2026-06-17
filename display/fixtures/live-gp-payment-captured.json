@@ -19,7 +19,7 @@
     "business_name": "Global Payments Merchant",
     "merchant_id": "MER_24b729ee1ce941c1bd27dfca8686ee6c",
     "site_id": "SITE-DEMO",
-    "document_type": "Card Payment",
+    "document_type": "Global Payments Sale",
     "status": "CAPTURED",
     "gp_event": "payment.captured",
     "voucher_date": "2026-06-17",

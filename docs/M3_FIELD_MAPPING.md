@@ -29,7 +29,7 @@
 
 | BP `event_type` | Label |
 |-----------------|-------|
-| `globalpayments_payment_captured` | Card Payment |
+| `globalpayments_payment_captured` | Global Payments Sale |
 | `globalpayments_order_completed` | POS Order (Completed) |
 | `globalpayments_order_created` | POS Order (Created) |
 | `globalpayments_order_closed` | POS Order (Closed) |

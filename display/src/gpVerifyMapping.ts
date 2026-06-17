@@ -88,7 +88,7 @@ export const ERP_DISPLAY_LABEL = "Global Payments (Genius POS)";
 export const PLATFORM_LABEL = "Genius POS";
 
 export const EVENT_TYPE_LABELS: Record<string, string> = {
-  globalpayments_payment_captured: "Card Payment",
+  globalpayments_payment_captured: "Global Payments Sale",
   globalpayments_order_completed: "POS Order (Completed)",
   globalpayments_order_created: "POS Order (Created)",
   globalpayments_order_closed: "POS Order (Closed)",

@@ -34,7 +34,7 @@ const samplePayment = {
     business_name: "Demo Cafe",
     merchant_id: "MER_abc",
     site_id: "SITE-1",
-    document_type: "Card Payment",
+    document_type: "Global Payments Sale",
     status: "CAPTURED",
     gp_event: "payment.captured",
     amount_enriched: true,
@@ -106,7 +106,7 @@ test("live TXN-LIVECHK fixture — enriched payment captured", () => {
     "$25.00",
   );
   assert.equal(page.businessRows[1].value, "MER_24b729ee1ce941c1bd27dfca8686ee6c");
-  assert.match(page.instructions, /Card Payment/);
+  assert.match(page.instructions, /Global Payments Sale/);
 });
 
 test("live anchor minimal fixture — metadata pending enrichment", () => {
